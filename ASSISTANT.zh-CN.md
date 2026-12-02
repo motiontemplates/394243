@@ -3,7 +3,7 @@
 沿宣纸手卷展开品牌故事，以水墨意象和卷轴转场营造东方叙事。
 
 模板与完整下载: https://motiongit.com/@motiongit/motiongit-promo-ink
-版本: 2.6.8-alpha.2
+版本: 2.6.8-alpha.3
 Demo 已公开，下载开放状态以官网为准。
 
 ## 技术资料
