@@ -1,7 +1,7 @@
 # Paper Scroll · Brand Story · MotionGit .motion
 
 Template and full package: https://motiongit.com/@motiongit/motiongit-promo-ink
-Version: 2.6.8-alpha.3
+Version: 2.6.8
 Demo available. Check the official page for current download availability.
 
 Declared runtime profile: html-canvas/1.

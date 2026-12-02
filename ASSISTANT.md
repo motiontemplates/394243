@@ -3,7 +3,7 @@
 Tell a brand story through an unfolding paper scroll, ink-inspired imagery and scroll transitions.
 
 Template & full download: https://motiongit.com/@motiongit/motiongit-promo-ink
-Version: 2.6.8-alpha.3
+Version: 2.6.8
 Demo available. Check the official page for current download availability.
 
 ## Technical reference
